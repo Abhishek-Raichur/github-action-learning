@@ -5,6 +5,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: print greating
-        run: echo "Hello Batman !"
+        run: |
+              echo "Hello Batman !"
+              echo "welcome to github family"
       - name: print goodbye
         run: echo "good bye bruce"
